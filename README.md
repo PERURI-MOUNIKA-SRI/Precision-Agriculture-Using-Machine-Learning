@@ -1,4 +1,4 @@
-# Precision Agriculture using Machine Learning and IOT
+# Precision Forming Decision Support System 
 
 ## DATA SOURCE 📊
 - [Crop recommendation dataset ](https://www.kaggle.com/atharvaingle/crop-recommendation-dataset) (custom built dataset)
